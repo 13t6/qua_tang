@@ -1,13 +1,20 @@
 CÂY THÔNG NEON – HƯỚNG DẪN SỬA LỜI CHÚC (không cần biết code)
 ==============================================================
 
+Gói này có HAI kiểu cây thông trong cùng một trang. Mở index.html, bấm "Kiểu 1" hoặc
+"Kiểu 2" ở giữa phía trên màn hình để đổi kiểu (thanh này tự mờ đi sau vài giây; di chuột
+hoặc chạm vào mép trên của màn hình là hiện lại).
+
+Muốn gửi thẳng một kiểu cho người nhận: thêm #2 vào cuối địa chỉ, ví dụ  .../cay-thong-neon/#2
+
+SỬA CHỮ (một chỗ duy nhất, cả hai kiểu đổi theo):
+
 1. Giải nén file .zip vừa tải về (chuột phải > Extract All / Giải nén tất cả).
 
-2. Trong thư mục vừa giải nén, chuột phải vào file  index.html
+2. Trong thư mục vừa giải nén, chuột phải vào file  noi-dung.js
    > Open with (Mở bằng) > Notepad.
 
-3. Ngay đầu file có khối chữ "SỬA CHỮ Ở ĐÂY". Chỉ sửa chữ nằm GIỮA HAI DẤU NGOẶC KÉP.
-   Ví dụ muốn đổi người nhận:
+3. Chỉ sửa chữ nằm GIỮA HAI DẤU NGOẶC KÉP. Ví dụ muốn đổi người nhận:
        guiToi: "GỬI: người thương của tôi",
    sửa thành:
        guiToi: "GỬI: tên người nhận",
@@ -20,9 +27,12 @@ CÂY THÔNG NEON – HƯỚNG DẪN SỬA LỜI CHÚC (không cần biết code)
 4. Bấm Ctrl + S để lưu. Đóng Notepad.
 
 5. Nhấp đúp vào index.html để mở bằng trình duyệt và xem thử.
-   Nếu trang trắng: có thể bạn lỡ xoá mất dấu ngoặc kép hoặc dấu phẩy, hãy mở lại và kiểm tra.
+   Nếu trang trắng hoặc không đổi chữ: có thể bạn lỡ xoá mất dấu ngoặc kép hoặc dấu phẩy,
+   hãy mở lại noi-dung.js và kiểm tra.
 
-6. Tặng quà: gửi cả thư mục (nén lại thành .zip) cho người nhận và dặn họ mở file index.html.
+6. Tặng quà: nén cả thư mục lại thành .zip gửi cho người nhận và dặn họ mở file index.html.
+   Đừng chép riêng lẻ một file: cả bốn file (index.html, kieu-1.html, kieu-2.html, noi-dung.js)
+   phải nằm chung một thư mục.
 
 Muốn có nhạc nền (tuỳ chọn): chép một file nhạc .mp3 của bạn vào cùng thư mục với index.html
 và đổi tên file nhạc thành  nhac-giang-sinh.mp3 . Không có file nhạc thì nút "Nhạc" tự ẩn.
