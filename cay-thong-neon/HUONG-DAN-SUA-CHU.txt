@@ -31,6 +31,11 @@ SỬA CHỮ (một chỗ duy nhất, cả hai kiểu đổi theo):
    hãy mở lại noi-dung.js và kiểm tra.
 
 6. Tặng quà: nén cả thư mục lại thành .zip gửi cho người nhận và dặn họ mở file index.html.
+
+   QUAN TRỌNG VỀ IPHONE: iPhone KHÔNG chạy được file HTML mở trực tiếp (từ ứng dụng Tệp, từ
+   tin nhắn hay file đính kèm); chỉ hiện chữ trên nền trắng/đen. Người dùng iPhone cần nhận một
+   ĐƯỜNG LINK (https://...) và mở bằng Safari. Muốn tặng cho người dùng iPhone, hãy đăng thư mục
+   này lên một trang web (ví dụ GitHub Pages) rồi gửi link, đừng gửi file zip.
    Đừng chép riêng lẻ một file: cả bốn file (index.html, kieu-1.html, kieu-2.html, noi-dung.js)
    phải nằm chung một thư mục.
 

@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#05050a">
   <title>Cây Thông Neon</title>
   <script src="noi-dung.js"></script>
   <script>
@@ -22,6 +24,7 @@
       position: fixed;
       inset: 0;
       width: 100vw;
+      height: 100%;   /* dự phòng cho iPhone đời cũ chưa hiểu dvh */
       height: 100dvh;
       border: 0;
       background: #05050a;
@@ -98,6 +101,11 @@
   </style>
 </head>
 <body>
+  <noscript>
+    <p style="position:fixed;left:16px;right:16px;top:30%;margin:0;text-align:center;color:#fff;font:500 16px/1.6 system-ui,-apple-system,sans-serif">
+      Thiệp cần chạy JavaScript. Trên iPhone hãy mở bằng <b>Safari</b> qua đường link (https://…), đừng mở trực tiếp file hay xem trước từ ứng dụng Tệp.
+    </p>
+  </noscript>
   <!-- thanh chọn kiểu đặt trước iframe để phím Tab tới nó trước -->
   <div id="thanh" class="thanh-chon" role="group" aria-label="Chọn kiểu cây thông">
     <button type="button" data-kieu="1" aria-pressed="true">Kiểu 1</button>
