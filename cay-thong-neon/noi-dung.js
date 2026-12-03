@@ -7,6 +7,10 @@
    ====================================================================== */
 window.NOI_DUNG = {
 
+  // Nhạc nền (tuỳ chọn): chép file nhạc vào cùng thư mục với index.html rồi ghi đúng tên file vào đây.
+  // Không có file nhạc thì nút Nhạc tự ẩn. Nếu bạn để nguyên, trang tự tìm file tên nhac-giang-sinh.mp3
+  nhac: "nhac-giang-sinh.mp3",
+
   // Tên hiện trên tab trình duyệt
   tenTab: "Cây Thông Neon",
 

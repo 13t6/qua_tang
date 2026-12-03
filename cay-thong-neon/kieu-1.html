@@ -2123,9 +2123,24 @@ $('musicBtn').addEventListener('click', () => { if (bgm.paused) playMusic(); els
 // mặc định bật: thử phát ngay; nếu trình duyệt chặn tự phát thì phát ngay ở lần chạm/bấm phím đầu tiên
 unlockEvents.forEach(n => addEventListener(n, unlockMusic, true));
 playMusic();
-// không có file nhạc (nhac-giang-sinh.mp3) cạnh index.html thì ẩn nút nhạc
+// tìm file nhạc cạnh index.html: tên ghi ở dòng nhac trong noi-dung.js, hoặc nhac-giang-sinh.mp3;
+// cũng thử thêm đuôi .mp3 và nhac-giang-sinh.mp3.mp3 (Windows hay ẩn đuôi nên đổi tên dễ thành .mp3.mp3).
+// Không tìm thấy file nào thì ẩn nút nhạc.
 function noMusic() { $('musicBtn').style.display = 'none'; unlockEvents.forEach(n => removeEventListener(n, unlockMusic, true)); }
-if (bgm.error) noMusic(); else bgm.addEventListener('error', noMusic);
+(function () {
+  var N = window.NOI_DUNG || {}, c = [], i = 0;
+  var add = function (x) { if (x && c.indexOf(x) < 0) c.push(x); };
+  var n = typeof N.nhac === 'string' ? N.nhac.trim() : '';
+  add(n); if (n && !/\.(mp3|m4a|ogg|wav|aac)$/i.test(n)) add(n + '.mp3');
+  add('nhac-giang-sinh.mp3'); add('nhac-giang-sinh.mp3.mp3');
+  function thuTiep() {
+    if (++i >= c.length) { noMusic(); return; }
+    bgm.src = c[i]; bgm.load(); playMusic();
+  }
+  bgm.addEventListener('error', thuTiep);
+  if (c[0] !== bgm.getAttribute('src')) { bgm.src = c[0]; bgm.load(); playMusic(); }
+  else if (bgm.error) thuTiep();
+})();
 const fsBtn = $('fsBtn'), rootEl = document.documentElement;
 if (!rootEl.requestFullscreen) fsBtn.style.display = 'none';
 fsBtn.addEventListener('click', () => {
