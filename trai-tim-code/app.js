@@ -432,6 +432,7 @@
 
     callHeart('init', dom.fx);
     syncAnchorNow();
+    if ((window.NOI_DUNG || {}).choPhepSua === false && dom.settingsBtn) dom.settingsBtn.style.display = 'none';
     initReducedMotion();
     initMusic();
     bindEvents();

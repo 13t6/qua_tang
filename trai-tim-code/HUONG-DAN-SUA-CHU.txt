@@ -12,7 +12,8 @@ THE HEART OF CODE - HƯỚNG DẪN SỬA CHỮ
      fileName : tên file hiện trên cửa sổ code
 4. Bấm Ctrl + S để lưu, rồi nhấp đúp index.html để xem thử.
 5. Người nhận cũng tự đổi được tên, lời nhắn, ngày ngay trên trang
-   (nút bút chì ở góc dưới bên phải). Chữ đó lưu trong trình duyệt của họ.
+   (nút bút chì ở góc dưới bên phải). Chữ đó chỉ lưu trong trình duyệt của họ, người khác không thấy.
+   Muốn ẩn nút bút chì: đổi dòng choPhepSua thành  choPhepSua: false
 
 NHẠC NỀN (không bắt buộc)
   Chép file .mp3 vào cùng thư mục với index.html, rồi ghi đúng tên file vào dòng nhac
