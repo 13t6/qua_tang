@@ -116,7 +116,7 @@
   }
   function makeSprites() {
     var rgbs = ['255,122,168', '255,77,141', '190,170,255', '255,236,242'], i, j;
-    for (i = 0; i < rgbs.length; i++) { SPR[i] = []; for (j = 0; j < SIZES.length; j++) SPR[i][j] = glow(32, rgbs[i], i === 3 ? 1 : 0.8); }
+    for (i = 0; i < rgbs.length; i++) { SPR[i] = []; for (j = 0; j < SIZES.length; j++) SPR[i][j] = glow(32, rgbs[i], i === 3 ? 0.75 : 0.5); }
     HAZE = [haze(128, '255,70,130', 0.26), haze(128, '150,110,255', 0.16)];
     for (i = 0; i < GLYPH_CHARS.length; i++) GLY[i] = [glyphSprite(GLYPH_CHARS[i], '190,170,255'), glyphSprite(GLYPH_CHARS[i], '255,150,190')];
   }
@@ -240,7 +240,7 @@
       x = sx[i] + (tx[i] - sx[i]) * k; y = sy[i] + (ty[i] - sy[i]) * k;
       if (k < 1) { x += -sy[i] * (1 - k) * 0.18; y += sx[i] * (1 - k) * 0.18; }
       tw = reduced ? 1 : 0.76 + 0.24 * Math.sin(time * sp[i] + ph[i]);
-      a = k * tw * (i < MAXO ? 0.95 : 0.6);
+      a = k * tw * (i < MAXO ? 0.7 : 0.6);
       if (jt) { var ja = (i < MAXO ? 0.16 : 0.3) * k; x += Math.sin(time * sp[i] * 0.7 + ph[i]) * ja; y += Math.cos(time * sp[i] * 0.55 + ph[i] * 1.7) * ja; }
       zz = tz[i] * k + (jt ? Math.sin(time * sp[i] * 0.4 + ph[i] * 2.3) * 0.9 : 0);
       xx = x * cr + zz * sr; zz = zz * cr - x * sr; x = xx;
@@ -250,7 +250,7 @@
       if (sweeping) {
         d2 = (tx[i] * 0.7 + ty[i] * 0.35) / 22 - sweepPos;
         g = Math.exp(-d2 * d2 * 26);
-        if (g > 0.02) { a += g * 0.6; sb = 1 + g * 0.55; }
+        if (g > 0.02) { a += g * 0.3; sb = 1 + g * 0.3; }
       }
       spr = SPR[col[i]][szb[i]];
       rr = SIZES[szb[i]] * szScale * sb * ps * (0.55 + 0.45 * k);
