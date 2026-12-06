@@ -8,6 +8,7 @@ Xem danh sách và bản chạy thử: https://13t6.github.io/#gifts
 |---|---|---|
 | Cây Thông Neon, kiểu 1 (hồng) | https://13t6.github.io/qua_tang/cay-thong-neon/#1 | [cay-thong-neon.zip](cay-thong-neon.zip) |
 | Cây Thông Neon, kiểu 2 (xanh) | https://13t6.github.io/qua_tang/cay-thong-neon/#2 | cùng gói zip trên |
+| The Heart of Code (trái tim 3D) | https://13t6.github.io/qua_tang/trai-tim-code/ | [trai-tim-code.zip](trai-tim-code.zip) |
 
 Một gói có cả hai kiểu; bấm **Kiểu 1 / Kiểu 2** ở giữa phía trên trang để đổi.
 

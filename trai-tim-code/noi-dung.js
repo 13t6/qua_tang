@@ -24,9 +24,9 @@ window.NOI_DUNG = {
   // Ngày kỷ niệm, viết theo dạng năm-tháng-ngày (để đếm thời gian đã bên nhau)
   date: "2024-02-14",
 
-  // Nhạc nền (tuỳ chọn): chép file .mp3 vào cùng thư mục với index.html rồi ghi đúng tên file vào đây.
+  // Nhạc nền (tuỳ chọn): chép file nhạc (.mp3 hoặc .m4a) vào cùng thư mục với index.html rồi ghi đúng tên file vào đây.
   // Không có file nhạc thì nút nhạc tự ẩn.
-  nhac: "nhac.mp3",
+  nhac: "nhac.m4a",
 
   // Nút bút chì cho người nhận tự đổi chữ: true = hiện, false = ẩn (người nhận không đổi được gì)
   choPhepSua: true
