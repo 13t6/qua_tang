@@ -1,0 +1,84 @@
+BÁNH SINH NHẬT NEON – HƯỚNG DẪN SỬA LỜI CHÚC (không cần biết code)
+==================================================================
+
+Mở index.html rồi bấm nút "Mở quà": hạt sáng xoáy lại ghép thành chiếc bánh neon, số tuổi, rồi nến tự thắp lửa,
+sau đó tấm thiệp hiện ra. Chạm vào nến (hoặc bấm "Thổi nến") để thổi tắt, hoặc bấm
+"Thổi qua micro" rồi thổi thật vào micro. Thổi xong sẽ có pháo hoa và một câu chúc.
+Muốn ước thêm lần nữa thì bấm "Thắp lại nến".
+
+SỬA CHỮ (chỉ sửa một file duy nhất):
+
+1. Giải nén file .zip vừa tải về (chuột phải > Extract All / Giải nén tất cả).
+
+2. Trong thư mục vừa giải nén, chuột phải vào file  noi-dung.js
+   > Open with (Mở bằng) > Notepad.
+
+3. Chỉ sửa chữ nằm GIỮA HAI DẤU NGOẶC KÉP. Ví dụ muốn đổi người nhận:
+       guiToi: "GỬI: người thương của tôi",
+   sửa thành:
+       guiToi: "GỬI: tên người nhận",
+
+   Lưu ý:
+   - Giữ nguyên dấu ngoặc kép  "  và dấu phẩy  ,  ở cuối dòng.
+   - Không gõ thêm dấu ngoặc kép " bên trong câu.
+   - Muốn thêm một dòng lời chúc: chép thêm một dòng giống dòng cũ, kể cả dấu phẩy cuối.
+
+4. Bấm Ctrl + S để lưu. Đóng Notepad.
+
+5. Nhấp đúp vào index.html để mở bằng trình duyệt và xem thử.
+   Nếu trang báo "Không đọc được file noi-dung.js": có thể bạn lỡ xoá mất dấu ngoặc kép
+   hoặc dấu phẩy. Hãy mở lại noi-dung.js và kiểm tra (trong lúc đó trang dùng chữ mặc định).
+
+6. Tặng quà: nén cả thư mục lại thành .zip gửi cho người nhận và dặn họ mở file index.html.
+
+   QUAN TRỌNG VỀ IPHONE: iPhone KHÔNG chạy được file HTML mở trực tiếp (từ ứng dụng Tệp, từ
+   tin nhắn hay file đính kèm); chỉ hiện chữ trên nền trắng/đen. Người dùng iPhone cần nhận một
+   ĐƯỜNG LINK (https://...) và mở bằng Safari. Muốn tặng cho người dùng iPhone, hãy đăng thư mục
+   này lên một trang web (ví dụ GitHub Pages) rồi gửi link, đừng gửi file zip.
+   Đừng chép riêng lẻ một file: cả năm file (index.html, style.css, banh.js, app.js, noi-dung.js)
+   phải nằm chung một thư mục.
+
+NHỮNG CHỖ HAY SỬA TRONG noi-dung.js:
+   tuoi: "20"         Số tuổi, hiện thành cây nến hình con số trên bánh (tối đa 3 chữ số).
+                      Để trống  tuoi: ""  thì bánh cắm 5 cây nến thường.
+   chuLon, guiToi, tieuDe
+                      Các dòng chữ trên thiệp.
+   loiChuc            Lời chúc trên thiệp, mỗi dòng một câu.
+   chucKhiThoiNen     Các câu hiện ra ngẫu nhiên mỗi lần thổi tắt nến.
+   mau: "hong"        Màu của bánh và thiệp: "hong" (hồng tím), "xanh" (xanh băng)
+                      hoặc "vang" (vàng cam).
+   choPhepSua: true   Cho người nhận tự sửa chữ ngay trên trang (nút hình bút chì).
+                      Đổi thành  false  để ẩn nút đó. Chữ người nhận tự sửa chỉ lưu trong
+                      trình duyệt của họ, không làm đổi file của bạn.
+
+ĐỔI MÀU KHÔNG CẦN SỬA FILE:
+   Người xem bấm nút hình giọt nước ở thanh nút dưới cùng để đổi màu.
+   Muốn gửi thẳng một màu: thêm #xanh hoặc #vang vào cuối đường link,
+   ví dụ  .../banh-sinh-nhat-neon/#xanh
+
+NHẠC NỀN:
+   Không cần làm gì: trang có sẵn bài "Happy Birthday" kiểu hộp nhạc, tự phát khi bấm "Mở quà".
+   Bấm nút hình nốt nhạc ở thanh nút dưới cùng để tắt hoặc bật lại.
+   Muốn dùng bài hát của bạn (tuỳ chọn):
+   1. Chép file nhạc .mp3 vào cùng thư mục với index.html.
+   2. Mở noi-dung.js, tìm dòng  nhac: ""  rồi điền tên file nhạc,
+      ví dụ  nhac: "bai-hat-cua-toi.mp3"
+   3. Lưu lại (Ctrl + S) rồi mở lại index.html.
+   Lưu ý: Windows thường ẩn đuôi .mp3 của file. Muốn thấy đuôi file: trong File Explorer bấm
+   thẻ "View" (Xem), chọn "Show" (Hiển thị) rồi tick "File name extensions" (Phần mở rộng tên tệp).
+   Nếu không tìm thấy file nhạc, trang tự dùng lại bài hộp nhạc có sẵn.
+
+THỔI NẾN BẰNG MICRO:
+   - Nút "Thổi qua micro" dùng được khi mở bằng đường link https://... hoặc mở file ngay trên
+     máy tính. Nếu link bắt đầu bằng http:// (không có chữ s) thì nút micro tự ẩn.
+   - Lần đầu, trình duyệt sẽ hỏi quyền dùng micro: bấm "Cho phép" (Allow).
+   - Không có micro, hoặc lỡ bấm "Chặn", thì cứ chạm vào nến để thổi.
+
+MÁY YẾU HOẶC ĐIỆN THOẠI CŨ:
+   Trang tự giảm hiệu ứng khi máy chạy chậm. Muốn nhẹ hơn nữa, thêm vào cuối đường link:
+   - ?q=low    bản nhẹ, ví dụ  .../banh-sinh-nhat-neon/?q=low
+   - ?calm=1   bản đứng yên, không chuyển động
+   Ghép với màu cũng được, ví dụ  .../banh-sinh-nhat-neon/?q=low#vang
+
+Các nút ở thanh dưới cùng (từ trái sang phải): xem lại từ đầu, bật/tắt nhạc, đổi màu,
+toàn màn hình, sửa chữ.
