@@ -2085,8 +2085,13 @@ function replay() {
 }
 const $ = id => document.getElementById(id);
 const WISHES = (window.NOI_DUNG && Array.isArray(NOI_DUNG.chucKhiMoQua) && NOI_DUNG.chucKhiMoQua.length) ? NOI_DUNG.chucKhiMoQua
-  : ['Chúc bạn một mùa Giáng Sinh thật ấm áp bên người thương ✨', 'Mong mọi điều ước của bạn sẽ thành hiện thực 🎄',
-  'Bình an và hạnh phúc luôn ở bên bạn 💖', 'Năm mới an khang, vạn sự như ý ❄️', 'Cảm ơn vì đã ở bên nhau trong mùa đông này 🎁'];
+  : ['Nay cũng Giáng Sinh rồi, chúc Mèo có một mùa Noel thật vui vẻ nha 🎄❤️
+ Chúc meo gặp nhiều điều may mắn và ấm bên gia đình 🥰🎄. 
+Tớ không giỏi nói những lời hay ho lắm, nhưng vẫn mong những điều vv tích cực nhất sẽ đến với Meo. 
+Cảm ơn Mèo vì đã xuất hiện và cả 4 tháng qua mang đến những niềm vui nhỏ và cả rất 
+nhiều cảm xúc khác nhau thật sự là cũng rất vui và tuyệt vời 
+                Thì Chúc Mèo luôn hạnh phúc bên gđ trong mùa giáng sinh gia ! 🥰
+                                 143🥰'];
 
 function giftHit(px, py) {
   if (!tree || (performance.now() - t0) / 1000 < L0 + 1.4) return false;
